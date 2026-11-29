@@ -40,6 +40,7 @@ The solution of the DSA question.
 | [0706-design-hashmap](https://github.com/HARI-01-01/DSA_QUES/tree/master/0706-design-hashmap) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/HARI-01-01/DSA_QUES/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0735-asteroid-collision](https://github.com/HARI-01-01/DSA_QUES/tree/master/0735-asteroid-collision) |
+| [0817-linked-list-components](https://github.com/HARI-01-01/DSA_QUES/tree/master/0817-linked-list-components) |
 | [0845-longest-mountain-in-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/0845-longest-mountain-in-array) |
 | [0877-stone-game](https://github.com/HARI-01-01/DSA_QUES/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/HARI-01-01/DSA_QUES/tree/master/0907-sum-of-subarray-minimums) |
@@ -180,6 +181,7 @@ The solution of the DSA question.
 | [0697-degree-of-an-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/0697-degree-of-an-array) |
 | [0705-design-hashset](https://github.com/HARI-01-01/DSA_QUES/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/HARI-01-01/DSA_QUES/tree/master/0706-design-hashmap) |
+| [0817-linked-list-components](https://github.com/HARI-01-01/DSA_QUES/tree/master/0817-linked-list-components) |
 | [1048-longest-string-chain](https://github.com/HARI-01-01/DSA_QUES/tree/master/1048-longest-string-chain) |
 | [1331-rank-transform-of-an-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/1331-rank-transform-of-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/HARI-01-01/DSA_QUES/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -772,6 +774,7 @@ The solution of the DSA question.
 | [0706-design-hashmap](https://github.com/HARI-01-01/DSA_QUES/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/HARI-01-01/DSA_QUES/tree/master/0707-design-linked-list) |
 | [0725-split-linked-list-in-parts](https://github.com/HARI-01-01/DSA_QUES/tree/master/0725-split-linked-list-in-parts) |
+| [0817-linked-list-components](https://github.com/HARI-01-01/DSA_QUES/tree/master/0817-linked-list-components) |
 | [1019-next-greater-node-in-linked-list](https://github.com/HARI-01-01/DSA_QUES/tree/master/1019-next-greater-node-in-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/HARI-01-01/DSA_QUES/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/HARI-01-01/DSA_QUES/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
