@@ -61,6 +61,7 @@ The solution of the DSA question.
 | [1386-cinema-seat-allocation](https://github.com/HARI-01-01/DSA_QUES/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/HARI-01-01/DSA_QUES/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1472-design-browser-history](https://github.com/HARI-01-01/DSA_QUES/tree/master/1472-design-browser-history) |
 | [1480-running-sum-of-1d-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/HARI-01-01/DSA_QUES/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1534-count-good-triplets](https://github.com/HARI-01-01/DSA_QUES/tree/master/1534-count-good-triplets) |
@@ -441,6 +442,7 @@ The solution of the DSA question.
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/HARI-01-01/DSA_QUES/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/HARI-01-01/DSA_QUES/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/HARI-01-01/DSA_QUES/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
+| [1472-design-browser-history](https://github.com/HARI-01-01/DSA_QUES/tree/master/1472-design-browser-history) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/HARI-01-01/DSA_QUES/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1544-make-the-string-great](https://github.com/HARI-01-01/DSA_QUES/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/HARI-01-01/DSA_QUES/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -790,6 +792,7 @@ The solution of the DSA question.
 | [1019-next-greater-node-in-linked-list](https://github.com/HARI-01-01/DSA_QUES/tree/master/1019-next-greater-node-in-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/HARI-01-01/DSA_QUES/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1367-linked-list-in-binary-tree](https://github.com/HARI-01-01/DSA_QUES/tree/master/1367-linked-list-in-binary-tree) |
+| [1472-design-browser-history](https://github.com/HARI-01-01/DSA_QUES/tree/master/1472-design-browser-history) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/HARI-01-01/DSA_QUES/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/HARI-01-01/DSA_QUES/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Tree
@@ -827,6 +830,7 @@ The solution of the DSA question.
 | [0901-online-stock-span](https://github.com/HARI-01-01/DSA_QUES/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HARI-01-01/DSA_QUES/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/HARI-01-01/DSA_QUES/tree/master/1357-apply-discount-every-n-orders) |
+| [1472-design-browser-history](https://github.com/HARI-01-01/DSA_QUES/tree/master/1472-design-browser-history) |
 ## Hash Function
 |  |
 | ------- |
@@ -860,6 +864,7 @@ The solution of the DSA question.
 | [0703-kth-largest-element-in-a-stream](https://github.com/HARI-01-01/DSA_QUES/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0901-online-stock-span](https://github.com/HARI-01-01/DSA_QUES/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HARI-01-01/DSA_QUES/tree/master/1352-product-of-the-last-k-numbers) |
+| [1472-design-browser-history](https://github.com/HARI-01-01/DSA_QUES/tree/master/1472-design-browser-history) |
 ## Queue
 |  |
 | ------- |
@@ -896,6 +901,7 @@ The solution of the DSA question.
 |  |
 | ------- |
 | [0460-lfu-cache](https://github.com/HARI-01-01/DSA_QUES/tree/master/0460-lfu-cache) |
+| [1472-design-browser-history](https://github.com/HARI-01-01/DSA_QUES/tree/master/1472-design-browser-history) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/HARI-01-01/DSA_QUES/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Shortest Path
 |  |
