@@ -352,6 +352,7 @@ The solution of the DSA question.
 | [2578-split-with-minimum-sum](https://github.com/HARI-01-01/DSA_QUES/tree/master/2578-split-with-minimum-sum) |
 | [2769-find-the-maximum-achievable-number](https://github.com/HARI-01-01/DSA_QUES/tree/master/2769-find-the-maximum-achievable-number) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/HARI-01-01/DSA_QUES/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/HARI-01-01/DSA_QUES/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/HARI-01-01/DSA_QUES/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3312-sorted-gcd-pair-queries](https://github.com/HARI-01-01/DSA_QUES/tree/master/3312-sorted-gcd-pair-queries) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/HARI-01-01/DSA_QUES/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -462,6 +463,7 @@ The solution of the DSA question.
 | [2104-sum-of-subarray-ranges](https://github.com/HARI-01-01/DSA_QUES/tree/master/2104-sum-of-subarray-ranges) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/HARI-01-01/DSA_QUES/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 | [2487-remove-nodes-from-linked-list](https://github.com/HARI-01-01/DSA_QUES/tree/master/2487-remove-nodes-from-linked-list) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/HARI-01-01/DSA_QUES/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/HARI-01-01/DSA_QUES/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Greedy
 |  |
@@ -814,6 +816,7 @@ The solution of the DSA question.
 | [2326-spiral-matrix-iv](https://github.com/HARI-01-01/DSA_QUES/tree/master/2326-spiral-matrix-iv) |
 | [2487-remove-nodes-from-linked-list](https://github.com/HARI-01-01/DSA_QUES/tree/master/2487-remove-nodes-from-linked-list) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/HARI-01-01/DSA_QUES/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/HARI-01-01/DSA_QUES/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/HARI-01-01/DSA_QUES/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Tree
 |  |
