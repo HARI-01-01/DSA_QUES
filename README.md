@@ -194,6 +194,7 @@ The solution of the DSA question.
 | [1370-increasing-decreasing-string](https://github.com/HARI-01-01/DSA_QUES/tree/master/1370-increasing-decreasing-string) |
 | [1386-cinema-seat-allocation](https://github.com/HARI-01-01/DSA_QUES/tree/master/1386-cinema-seat-allocation) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/HARI-01-01/DSA_QUES/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1797-design-authentication-manager](https://github.com/HARI-01-01/DSA_QUES/tree/master/1797-design-authentication-manager) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/HARI-01-01/DSA_QUES/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/HARI-01-01/DSA_QUES/tree/master/2367-number-of-arithmetic-triplets) |
@@ -800,6 +801,7 @@ The solution of the DSA question.
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/HARI-01-01/DSA_QUES/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1367-linked-list-in-binary-tree](https://github.com/HARI-01-01/DSA_QUES/tree/master/1367-linked-list-in-binary-tree) |
 | [1472-design-browser-history](https://github.com/HARI-01-01/DSA_QUES/tree/master/1472-design-browser-history) |
+| [1797-design-authentication-manager](https://github.com/HARI-01-01/DSA_QUES/tree/master/1797-design-authentication-manager) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/HARI-01-01/DSA_QUES/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/HARI-01-01/DSA_QUES/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Tree
@@ -838,6 +840,7 @@ The solution of the DSA question.
 | [1352-product-of-the-last-k-numbers](https://github.com/HARI-01-01/DSA_QUES/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/HARI-01-01/DSA_QUES/tree/master/1357-apply-discount-every-n-orders) |
 | [1472-design-browser-history](https://github.com/HARI-01-01/DSA_QUES/tree/master/1472-design-browser-history) |
+| [1797-design-authentication-manager](https://github.com/HARI-01-01/DSA_QUES/tree/master/1797-design-authentication-manager) |
 ## Hash Function
 |  |
 | ------- |
@@ -909,6 +912,7 @@ The solution of the DSA question.
 | ------- |
 | [0460-lfu-cache](https://github.com/HARI-01-01/DSA_QUES/tree/master/0460-lfu-cache) |
 | [1472-design-browser-history](https://github.com/HARI-01-01/DSA_QUES/tree/master/1472-design-browser-history) |
+| [1797-design-authentication-manager](https://github.com/HARI-01-01/DSA_QUES/tree/master/1797-design-authentication-manager) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/HARI-01-01/DSA_QUES/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Shortest Path
 |  |
