@@ -98,6 +98,7 @@ The solution of the DSA question.
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/HARI-01-01/DSA_QUES/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/HARI-01-01/DSA_QUES/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3285-find-indices-of-stable-mountains](https://github.com/HARI-01-01/DSA_QUES/tree/master/3285-find-indices-of-stable-mountains) |
 | [3312-sorted-gcd-pair-queries](https://github.com/HARI-01-01/DSA_QUES/tree/master/3312-sorted-gcd-pair-queries) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HARI-01-01/DSA_QUES/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -209,6 +210,7 @@ The solution of the DSA question.
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/HARI-01-01/DSA_QUES/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/HARI-01-01/DSA_QUES/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/HARI-01-01/DSA_QUES/tree/master/3312-sorted-gcd-pair-queries) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HARI-01-01/DSA_QUES/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/HARI-01-01/DSA_QUES/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -817,6 +819,7 @@ The solution of the DSA question.
 | [2487-remove-nodes-from-linked-list](https://github.com/HARI-01-01/DSA_QUES/tree/master/2487-remove-nodes-from-linked-list) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/HARI-01-01/DSA_QUES/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/HARI-01-01/DSA_QUES/tree/master/2816-double-a-number-represented-as-a-linked-list) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/HARI-01-01/DSA_QUES/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Tree
 |  |
