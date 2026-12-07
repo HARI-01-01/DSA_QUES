@@ -821,6 +821,7 @@ The solution of the DSA question.
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/HARI-01-01/DSA_QUES/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1367-linked-list-in-binary-tree](https://github.com/HARI-01-01/DSA_QUES/tree/master/1367-linked-list-in-binary-tree) |
 | [1472-design-browser-history](https://github.com/HARI-01-01/DSA_QUES/tree/master/1472-design-browser-history) |
+| [1669-merge-in-between-linked-lists](https://github.com/HARI-01-01/DSA_QUES/tree/master/1669-merge-in-between-linked-lists) |
 | [1797-design-authentication-manager](https://github.com/HARI-01-01/DSA_QUES/tree/master/1797-design-authentication-manager) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/HARI-01-01/DSA_QUES/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2326-spiral-matrix-iv](https://github.com/HARI-01-01/DSA_QUES/tree/master/2326-spiral-matrix-iv) |
