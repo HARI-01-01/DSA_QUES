@@ -9,9 +9,8 @@ public:
         long long last = 1LL*arr[n-1]*arr[n-2];
         long long both = 1LL*arr[n-1]*arr[0];
 
-        long long maxi  = max(abs(first),max(abs(last),abs(both)));
 
-        return maxi*1e5;
+        return max(abs(first),max(abs(last),abs(both)))*1e5;
         
     }
 };
