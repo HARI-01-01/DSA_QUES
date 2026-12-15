@@ -77,6 +77,7 @@ The solution of the DSA question.
 | [1882-process-tasks-using-servers](https://github.com/HARI-01-01/DSA_QUES/tree/master/1882-process-tasks-using-servers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/HARI-01-01/DSA_QUES/tree/master/1992-find-all-groups-of-farmland) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/HARI-01-01/DSA_QUES/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/HARI-01-01/DSA_QUES/tree/master/2097-valid-arrangement-of-pairs) |
@@ -317,6 +318,7 @@ The solution of the DSA question.
 | [1267-count-servers-that-communicate](https://github.com/HARI-01-01/DSA_QUES/tree/master/1267-count-servers-that-communicate) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/HARI-01-01/DSA_QUES/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1992-find-all-groups-of-farmland](https://github.com/HARI-01-01/DSA_QUES/tree/master/1992-find-all-groups-of-farmland) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/HARI-01-01/DSA_QUES/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/HARI-01-01/DSA_QUES/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2326-spiral-matrix-iv](https://github.com/HARI-01-01/DSA_QUES/tree/master/2326-spiral-matrix-iv) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/HARI-01-01/DSA_QUES/tree/master/2658-maximum-number-of-fish-in-a-grid) |
@@ -699,6 +701,7 @@ The solution of the DSA question.
 | [1563-stone-game-v](https://github.com/HARI-01-01/DSA_QUES/tree/master/1563-stone-game-v) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/HARI-01-01/DSA_QUES/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1668-maximum-repeating-substring](https://github.com/HARI-01-01/DSA_QUES/tree/master/1668-maximum-repeating-substring) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/HARI-01-01/DSA_QUES/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/HARI-01-01/DSA_QUES/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/HARI-01-01/DSA_QUES/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/HARI-01-01/DSA_QUES/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
