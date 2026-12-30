@@ -350,6 +350,7 @@ The solution of the DSA question.
 | [0224-basic-calculator](https://github.com/HARI-01-01/DSA_QUES/tree/master/0224-basic-calculator) |
 | [0263-ugly-number](https://github.com/HARI-01-01/DSA_QUES/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/HARI-01-01/DSA_QUES/tree/master/0264-ugly-number-ii) |
+| [0319-bulb-switcher](https://github.com/HARI-01-01/DSA_QUES/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/HARI-01-01/DSA_QUES/tree/master/0368-largest-divisible-subset) |
 | [0382-linked-list-random-node](https://github.com/HARI-01-01/DSA_QUES/tree/master/0382-linked-list-random-node) |
 | [0412-fizz-buzz](https://github.com/HARI-01-01/DSA_QUES/tree/master/0412-fizz-buzz) |
@@ -1038,4 +1039,8 @@ The solution of the DSA question.
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/HARI-01-01/DSA_QUES/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/HARI-01-01/DSA_QUES/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
