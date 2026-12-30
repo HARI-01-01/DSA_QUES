@@ -77,6 +77,7 @@ The solution of the DSA question.
 | [1882-process-tasks-using-servers](https://github.com/HARI-01-01/DSA_QUES/tree/master/1882-process-tasks-using-servers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/HARI-01-01/DSA_QUES/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/HARI-01-01/DSA_QUES/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -205,6 +206,7 @@ The solution of the DSA question.
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/HARI-01-01/DSA_QUES/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1797-design-authentication-manager](https://github.com/HARI-01-01/DSA_QUES/tree/master/1797-design-authentication-manager) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/HARI-01-01/DSA_QUES/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/HARI-01-01/DSA_QUES/tree/master/2301-match-substring-after-replacement) |
@@ -562,6 +564,7 @@ The solution of the DSA question.
 | [1221-split-a-string-in-balanced-strings](https://github.com/HARI-01-01/DSA_QUES/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1267-count-servers-that-communicate](https://github.com/HARI-01-01/DSA_QUES/tree/master/1267-count-servers-that-communicate) |
 | [1370-increasing-decreasing-string](https://github.com/HARI-01-01/DSA_QUES/tree/master/1370-increasing-decreasing-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2833-furthest-point-from-origin](https://github.com/HARI-01-01/DSA_QUES/tree/master/2833-furthest-point-from-origin) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/HARI-01-01/DSA_QUES/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -632,6 +635,7 @@ The solution of the DSA question.
 | [1816-truncate-sentence](https://github.com/HARI-01-01/DSA_QUES/tree/master/1816-truncate-sentence) |
 | [1844-replace-all-digits-with-characters](https://github.com/HARI-01-01/DSA_QUES/tree/master/1844-replace-all-digits-with-characters) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/HARI-01-01/DSA_QUES/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/HARI-01-01/DSA_QUES/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/HARI-01-01/DSA_QUES/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/HARI-01-01/DSA_QUES/tree/master/2243-calculate-digit-sum-of-a-string) |
