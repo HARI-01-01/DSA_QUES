@@ -85,6 +85,7 @@ The solution of the DSA question.
 | [2097-valid-arrangement-of-pairs](https://github.com/HARI-01-01/DSA_QUES/tree/master/2097-valid-arrangement-of-pairs) |
 | [2104-sum-of-subarray-ranges](https://github.com/HARI-01-01/DSA_QUES/tree/master/2104-sum-of-subarray-ranges) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/2190-most-frequent-number-following-key-in-an-array) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/HARI-01-01/DSA_QUES/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2256-minimum-average-difference](https://github.com/HARI-01-01/DSA_QUES/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/HARI-01-01/DSA_QUES/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2295-replace-elements-in-an-array](https://github.com/HARI-01-01/DSA_QUES/tree/master/2295-replace-elements-in-an-array) |
@@ -642,6 +643,7 @@ The solution of the DSA question.
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/HARI-01-01/DSA_QUES/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/HARI-01-01/DSA_QUES/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/HARI-01-01/DSA_QUES/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/HARI-01-01/DSA_QUES/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2301-match-substring-after-replacement](https://github.com/HARI-01-01/DSA_QUES/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/HARI-01-01/DSA_QUES/tree/master/2409-count-days-spent-together) |
 | [2833-furthest-point-from-origin](https://github.com/HARI-01-01/DSA_QUES/tree/master/2833-furthest-point-from-origin) |
