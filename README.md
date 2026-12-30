@@ -134,6 +134,7 @@ The solution of the DSA question.
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/HARI-01-01/DSA_QUES/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/HARI-01-01/DSA_QUES/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/HARI-01-01/DSA_QUES/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/HARI-01-01/DSA_QUES/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/HARI-01-01/DSA_QUES/tree/master/3866-first-unique-even-element) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/HARI-01-01/DSA_QUES/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/HARI-01-01/DSA_QUES/tree/master/3886-sum-of-sortable-integers) |
@@ -235,6 +236,7 @@ The solution of the DSA question.
 | [3718-smallest-missing-multiple-of-k](https://github.com/HARI-01-01/DSA_QUES/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/HARI-01-01/DSA_QUES/tree/master/3731-find-missing-elements) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/HARI-01-01/DSA_QUES/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
+| [3842-toggle-light-bulbs](https://github.com/HARI-01-01/DSA_QUES/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/HARI-01-01/DSA_QUES/tree/master/3866-first-unique-even-element) |
 | [3934-smallest-unique-subarray](https://github.com/HARI-01-01/DSA_QUES/tree/master/3934-smallest-unique-subarray) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/HARI-01-01/DSA_QUES/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
@@ -269,6 +271,7 @@ The solution of the DSA question.
 | [3727-maximum-alternating-sum-of-squares](https://github.com/HARI-01-01/DSA_QUES/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/HARI-01-01/DSA_QUES/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/HARI-01-01/DSA_QUES/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/HARI-01-01/DSA_QUES/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/HARI-01-01/DSA_QUES/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/HARI-01-01/DSA_QUES/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/HARI-01-01/DSA_QUES/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -451,6 +454,7 @@ The solution of the DSA question.
 | [3498-reverse-degree-of-a-string](https://github.com/HARI-01-01/DSA_QUES/tree/master/3498-reverse-degree-of-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/HARI-01-01/DSA_QUES/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/HARI-01-01/DSA_QUES/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/HARI-01-01/DSA_QUES/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/HARI-01-01/DSA_QUES/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3894-traffic-signal-color](https://github.com/HARI-01-01/DSA_QUES/tree/master/3894-traffic-signal-color) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/HARI-01-01/DSA_QUES/tree/master/4065-rearrange-array-by-removing-distinct-values) |
