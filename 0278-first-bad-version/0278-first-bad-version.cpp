@@ -3,7 +3,7 @@
 
 class Solution {
 public:
-    int firstBadVersion(int n) {
+     int firstBadVersion(int n) {
         int str = 1;
         int end = n;
         while(str<=end){
