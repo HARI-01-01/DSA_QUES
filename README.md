@@ -556,6 +556,7 @@ The solution of the DSA question.
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/HARI-01-01/DSA_QUES/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/HARI-01-01/DSA_QUES/tree/master/0300-longest-increasing-subsequence) |
 | [1201-ugly-number-iii](https://github.com/HARI-01-01/DSA_QUES/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/HARI-01-01/DSA_QUES/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -1044,4 +1045,8 @@ The solution of the DSA question.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/HARI-01-01/DSA_QUES/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/HARI-01-01/DSA_QUES/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
